@@ -1,0 +1,29 @@
+cff-version: 1.0.1
+message: Please cite this software using these metadata.
+title: Patinha do bem
+authors:
+  - family-names: Fernandes Ferreira Silva
+    given-names: Sofia 
+  - family-names: Ferreira Silva
+    given-names: Larissa
+  - family-names: Romano Bezerra Seabra
+    given-names: Izabella
+  - family-names: Villani Cunha
+    given-names: Ivo
+  - family-names: Miranda Ferreira
+    given-names: Marcos Antonio
+  - name-suffix: Professora
+    affiliation: PUC Minas
+    family-names: Gomes Amaral
+    given-names: Cleia Marcia
+  - name-suffix: Professora
+    affiliation: PUC Minas
+    family-names: Ribeiro de Souza 
+    given-names: Joana Gabriela  
+keywords:
+  - adocao, adotar, abrigo, ONG
+  - pets, cachorro, gato, animais de estimação
+repository-code: https://github.com/ICEI-PUC-Minas-PPLES-TI/plf-es-2025-2-ti2-1381100-patinhas-amigas.git
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2025-11-27
