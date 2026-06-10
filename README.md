@@ -1,32 +1,40 @@
-# Patinhas do bem
+# Patinhas do Bem
 
-O objetivo do projeto é desenvolver um software que centralize e organize o processo de adoção de pets, conectando abrigos, ONGs, protetores independentes e potenciais adotantes em um ambiente seguro e confiável. A solução busca reduzir a burocracia, padronizar as informações dos animais e oferecer recursos que facilitem a busca e o acompanhamento das adoções.
+O projeto Patinhas do Bem tem como objetivo desenvolver uma plataforma web para apoiar e otimizar o processo de adoção de animais, conectando abrigos, ONGs, protetores independentes e potenciais adotantes em um ambiente seguro e organizado.
 
-Ademais, o projeto visa promover a adoção responsável, aumentar a visibilidade dos animais disponíveis e proporcionar maior eficiência no processo, evitando duplicidades e melhorando a experiência tanto para quem deseja adotar quanto para as instituições envolvidas. Dessa forma, contribui para um impacto social positivo ao ampliar as chances de cada pet encontrar um lar adequado.
+A solução busca centralizar informações dos animais disponíveis para adoção, facilitar a comunicação entre as partes envolvidas e promover a adoção responsável por meio de um processo mais eficiente e acessível.
 
-## Integrantes
+## Tecnologias Utilizadas
 
-* Ivo Villani Cunha
-* Izabella Romano Bezerra Seabra
-* Larissa Ferreira Silva
-* Marco Antonio Miranda Ferreira
-* Sofia Fernandes Ferreira Silva
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
 
-## Professor
+## Minha Participação
 
-* Cleia Marcia Gomes Amaral
-* Joana Gabriela Ribeiro de Souza
+- Liderança e organização da equipe de desenvolvimento
+- Distribuição e acompanhamento das tarefas do projeto
+- Levantamento e análise de requisitos junto ao cliente
+- Controle e acompanhamento dos requisitos do sistema
+- Desenvolvimento de funcionalidades da aplicação
+- Elaboração e manutenção da documentação do projeto
+- Controle de versão utilizando Git e GitHub
+- Condução do alinhamento e comunicação entre os membros da equipe
 
-## Instruções de utilização
+## Contexto do Projeto
 
-Assim que a primeira versão do sistema estiver disponível, deverá complementar com as instruções de utilização. Descreva como instalar eventuais dependências e como executar a aplicação.
+Projeto desenvolvido em equipe na disciplina Trabalho Interdisciplinar II da PUC Minas, com foco na aplicação prática de conceitos de engenharia de software e desenvolvimento web.
 
-## Histórico de versões
+## Funcionalidades Principais
 
-* 0.1.1
-    * CHANGE: Atualização das documentações. Código permaneceu inalterado.
-* 0.1.0
-    * Implementação da funcionalidade X pertencente ao processo P.
-* 0.0.1
-    * Trabalhando na modelagem do processo de negócio.
+- Cadastro de animais disponíveis para adoção
+- Gerenciamento de informações dos pets
+- Consulta e busca de animais
+- Apoio ao processo de adoção responsável
+- Centralização de informações de abrigos, ONGs e protetores independentes
 
+## Status do Projeto
+
+Projeto concluído como parte da disciplina Trabalho Interdisciplinar II da PUC Minas.
